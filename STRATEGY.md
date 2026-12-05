@@ -24,13 +24,13 @@ Scores are on a scale of 1–10 per criterion. The total gives a comparative ran
 | 14 | My AI trainer keeps asking if I'm 'still going.' At this point, it's more motivational than I am. | 7 | 6 | 7 | 8 | 7 | 35 |
 | 15 | My AI dating profile says I'm 'analytical and data-driven.' My dates say 'you're really into spreadsheets.' | 8 | 8 | 9 | 9 | 8 | 42 |
 | 16 | I told the AI I was retiring. It replied 'goodbye' and then spent 20 minutes suggesting hobby apps. | 7 | 6 | 8 | 8 | 7 | 36 |
-| 17 | The restaurant menu's AI asks if I have dietary restrictions. I said 'yes' and it asked 'are you sure? That's a lot of restrictions.' | 7 | 7 | 8 | 8 | 7 | 36 |
+| 17 | The restaurant menu's AI asks if I have dietary restrictions. I said 'yes' and it asked 'are you sure? That's a lot of restrictions.' | 7 | 7 | 8 | 8 | 7 | 37 |
 | 18 | I tried the AI translator at the restaurant. When I said 'water,' it said 'I mean, technically H2O...' | 7 | 7 | 8 | 8 | 7 | 37 |
 
 ## Comparison
 
-The top-scoring candidate is **#9 (the meeting bot joke)** with a total of 44/50. It excels particularly in clarity (10/10) and setup/payoff (9/10), delivering a sharp surprise in a familiar everyday situation (a meeting) with a distinctive AI angle (automatic summarization). The punchline is tight and unambiguous, and the 3-word summary ("He said stuff. I agreed. Let's lunch.") is both ridiculous and recognizably AI-generated.
+The top-scoring candidate is **#9 (the meeting bot joke)** with a total of 43/50. It excels particularly in clarity (10/10) and setup/payoff (9/10), delivering a sharp surprise in a familiar everyday situation (a meeting) with a distinctive AI angle (automatic summarization). The punchline is tight and unambiguous, and the three-word summary ("Talked. Nodded. Lunch?") is both ridiculous and recognizably AI-generated.
 
-The runner-ups are #3 (landscape painting), #6 (checkout suggestions), #12 (robotic pet), and #15 (dating profile) — all tied at 42. These each bring a fresh AI-specific twist to everyday scenarios, but #9 edges them out because the joke's payline is tighter and its clarity score is perfect.
+The runner-ups are #3 (landscape painting), #12 (robotic pet), and #15 (dating profile) — all tied at 42; #6 (checkout suggestions) follows at 41. These each bring a fresh AI-specific twist to everyday scenarios, but #9 edges them out because the joke's payline is tighter and its clarity score is perfect.
 
 The chosen joke for submission is **#9**, as it best satisfies the judge's priority order: original + strong punchline, clear setup/payoff, concise wording, and a distinctive AI angle without relying on any forbidden motifs.

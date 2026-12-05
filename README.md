@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/nastavnikaleksandar/makefun-viral-ai-jokes-20261205/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/nastavnikaleksandar/makefun-viral-ai-jokes-20261205/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-One line, one laugh: an AI meeting bot reduces a 1-hour call to 3 words — "He said stuff. I agreed. Let's lunch." A deadpan observation of automation's limits in the modern workplace.
+One line, one laugh: an AI meeting bot reduces an hour-long call to three words — "Talked. Nodded. Lunch?" A deadpan observation of automation's limits in the modern workplace.
 
 ## Run it
 
